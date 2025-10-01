@@ -14,18 +14,20 @@ body {
     rgba(253, 29, 29, 1) 100%,
     rgba(252, 176, 69, 1) 100%
   );
+  font-size: 26px;
 }
 
 h1 {
   font-size: 28px;
   margin-bottom: 40px;
+  margin-top: 100px;
 }
 
-/* Área dos botões centralizados */
+/* Área dos botões */
 .botoes {
-  display: flex;
-  gap: 20px; /* espaço entre Sim e Não */
   position: relative;
+  width: 100%;
+  height: 100%;
 }
 
 /* Botões padrão */
@@ -38,17 +40,23 @@ h1 {
   cursor: pointer;
   text-decoration: none;
   color: white;
+  position: absolute;
+  margin: block;
 }
 
 /* Botão Sim */
 .sim {
   background-color: green;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
 }
 
 /* Botão Não */
 .nao {
   background-color: red;
-  position: relative; /* começa normal, lado a lado */
+  left: 100px;
+  top: 200px;
   transition: all 0.2s ease;
 }
 
@@ -62,8 +70,4 @@ h1 {
     rgba(252, 176, 69, 1) 100%
   );
   font-size: 26px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
 }
